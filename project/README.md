@@ -16,3 +16,5 @@ python -B -X utf8 src/analysis.py
 Результаты появятся в [answers.txt](results/answers.txt), графики в папке [charts](charts/). Выводы записаны в [report.md](report.md).
 
 [Дашборд в Yandex DataLens](https://datalens.yandex/ucycvyoerp1cc?_share_link=public)
+
+[Dashboard screenshot](dashboard/dashboard.png)
